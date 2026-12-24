@@ -1,5 +1,3 @@
-import React from "react";
-
 import styles from "../styles/Global";
 import assets from "../assets";
 import Button from "./Button";
